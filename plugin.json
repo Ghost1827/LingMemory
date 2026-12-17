@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lingmemory",
+  "version": "0.20.0",
+  "description": "本地时间感知与跨会话记忆，按身份和工作目录隔离。",
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "灵忆",
+        "shortDescription": "从本地 SQLite 召回相关约定和闲聊背景。"
+      }
+    }
+  }
+}

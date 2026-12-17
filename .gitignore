@@ -1,0 +1,27 @@
+# User data and local configuration
+settings.json
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.jsonl
+*.bak
+*.key
+*.pem
+.local/
+data/
+backups/
+exports/
+sessions/
+
+# Development artifacts
+node_modules/
+coverage/
+dist/
+tmp/

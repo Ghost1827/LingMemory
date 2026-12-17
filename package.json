@@ -1,0 +1,12 @@
+{
+  "name": "lingmemory",
+  "version": "0.20.0",
+  "private": true,
+  "description": "Offline, identity-scoped conversational memory",
+  "main": "src/index.cjs",
+  "scripts": {
+    "build": "node scripts/package.cjs",
+    "test": "node --test",
+    "demo": "node examples/offline.cjs"
+  }
+}
